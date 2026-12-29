@@ -1,0 +1,6 @@
+name = "A277056Comparator"
+defaultTargets = ["Challenge", "Solution"]
+[[lean_lib]]
+name = "Challenge"
+[[lean_lib]]
+name = "Solution"
